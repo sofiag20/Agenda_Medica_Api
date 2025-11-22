@@ -1,0 +1,54 @@
+{
+    "pacientes": [
+    {
+        "id": 1,
+        "nombre": "Juan Pérez",
+        "edad": 35,
+        "telefono": "8442851839",
+        "correo": "juan.perez@gmail.com",
+        "notas": "Paciente con hipertensión controlada"
+    },
+    {
+        "id": 2,
+        "nombre": "Sofia Salzar",
+        "edad": 28,
+        "telefono": "8441792508",
+        "correo": "sofia.salazar@gmail.com",
+        "notas": "Revisión general"
+    }
+    ],
+    "doctores": [
+    {
+        "id": 1,
+        "nombre": "Dra. Angelica Alvarado",
+        "especialidad": "Gastroenterología",
+        "telefono": "8441045810",
+        "correo": "angelica.alvarado.ramos@gmail.com"
+    },
+    {
+        "id": 2,
+        "nombre": "Dr. Carlos Gómez",
+        "especialidad": "Pediatría",
+        "telefono": "8441792409",
+        "correo": "carlos.gomez@gmail.com"
+    }
+    ],
+    "citas": [
+    {
+        "id": 1,
+        "pacienteId": 1,
+        "doctorId": 1,
+        "fechaHora": "2025-11-22T10:00:00",
+        "motivo": "Control de hipertensión",
+        "estado": "Programada"
+    },
+    {
+        "id": 2,
+        "pacienteId": 2,
+        "doctorId": 2,
+        "fechaHora": "2025-11-23T16:30:00",
+        "motivo": "Consulta de revisión",
+        "estado": "Programada"
+        }
+    ]
+}

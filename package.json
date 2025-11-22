@@ -1,0 +1,12 @@
+{
+    "name": "agenda-medica-api",
+    "version": "1.0.0",
+    "description": "Backend JSON Server para Agenda Médica",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+        "dependencies": {
+            "json-server": "^0.17.4"
+    }
+}
